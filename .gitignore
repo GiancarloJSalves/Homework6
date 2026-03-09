@@ -1,3 +1,9 @@
+# data destinated for data lakes
+*.parquet
+*.csv
+*.gz
+DTCHomework6/notebooks/data
+DTCHomework6/notebooks/fhvhv_tripdata_2021-01.csv.gz
 # Python-generated files
 __pycache__/
 *.py[oc]
